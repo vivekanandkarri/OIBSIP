@@ -1,0 +1,5 @@
+requests==2.31.0
+python-dotenv==1.0.1
+geocoder==1.38.1
+pillow==10.3.0
+ttkbootstrap==1.10.1
